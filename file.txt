@@ -1,0 +1,5 @@
+L dlist 1 50
+Q queue 0 
+M arr 2 15 30
+F list 2 dog cat
+S stack 1 20
